@@ -9,6 +9,8 @@
 	--primary: #1976d2;
 	--back: #1e1e1e;
 	--text: #fafafa;
+	--green: #388e3c;
+	--red: #f44336;
 }
 
 h1 {
@@ -18,10 +20,9 @@ h1 {
 .button {
 	color: var(--text);
 	font-size: 120%;
-	border: 1px solid var(--primary);
+	border: 1px solid var(--back);
 	border-radius: 7px;
 	padding: 0.5rem;
-	background-color: var(--primary);
 	width: 30%;
 }
 
@@ -53,4 +54,12 @@ body {
 	height: 8em;
 	width: 20em;
 	background-color: var(--back);
+}
+
+[id="noDPIstop"] {
+	background-color: var(--red);
+}
+
+[id="noDPIselect"] {
+	background-color: var(--green);	
 }
