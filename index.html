@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="./styles.css">
+</head>
+<body>
+	<div class="page" hidden id="disabled">
+		<h1>Proxy disabled</h1>
+		<div class="buttons-wrapper">
+			<button id="noDPIselect" class="button select">On</button>
+			<!-- <button id="VPNselect" class="button select">VPN</button> -->
+		</div>
+	</div>
+	<div class="page" hidden id="nodpi">
+		<!-- <h1>Proxy: <b>NoDPI</b></h1> -->
+		<h1>Proxy enabled</h1>
+		<button class="button" id="noDPIstop">Off</button>
+	</div>
+	<div class="page" hidden id="vpn">
+		<h1>Proxy: <b>VPN</b></h1>
+		<button class="button" id="vpnStop">STOP</button>
+	</div>
+	<script src="proxy.js"></script>
+</body>
+</html>

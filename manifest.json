@@ -1,0 +1,10 @@
+{
+  "name": "Proxy",
+  "manifest_version": 3,
+  "version": "0.1",
+  "description": "Set proxy settings",
+  "permissions": ["proxy"],
+  "action": {
+    "default_popup": "index.html"
+  }
+}
